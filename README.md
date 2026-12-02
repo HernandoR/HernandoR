@@ -33,7 +33,7 @@ Algorithm Engineer focused on 3D reconstruction, machine learning, and scalable 
 _Auto-updated daily by GitHub Actions based on recent repository activity._
 
 <!-- RECENT_REPOS:START -->
-- [HernandoR/not3code](https://github.com/HernandoR/not3code) — The best way to control Claude Code, Codex and more from any computer or phone _(TypeScript, updated: 2026-12-01)_
+- [HernandoR/not3code](https://github.com/HernandoR/not3code) — The best way to control Claude Code, Codex and more from any computer or phone _(TypeScript, updated: 2026-12-02)_
 - [HernandoR/duck-viewer](https://github.com/HernandoR/duck-viewer) — Duck Viewer — an unofficial VS Code extension for querying data files with the DuckDB engine. Not affiliated with DuckDB Labs. _(TypeScript, updated: 2026-11-01)_
 - [HernandoR/dotfiles](https://github.com/HernandoR/dotfiles) — :wrench: .files based on lix and mise _(Python, updated: 2026-12-01)_
 - [HernandoR/contextscope](https://github.com/HernandoR/contextscope) — Dashboard for auditing and trimming Claude Code's per-turn context—skills, agents, hooks, MEMORY.md, sessions. _(TypeScript, updated: 2026-11-15)_
