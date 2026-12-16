@@ -33,8 +33,8 @@ Algorithm Engineer focused on 3D reconstruction, machine learning, and scalable 
 _Auto-updated daily by GitHub Actions based on recent repository activity._
 
 <!-- RECENT_REPOS:START -->
-- [HernandoR/Ferrum](https://github.com/HernandoR/Ferrum) — Headless Rust orchestration server for T3 Code _(Rust, updated: 2026-12-15)_
-- [HernandoR/not3-rs](https://github.com/HernandoR/not3-rs) — a rust rewrite of https://github.com/HernandoR/not3code _(TypeScript, updated: 2026-12-15)_
+- [HernandoR/not3-rs](https://github.com/HernandoR/not3-rs) — a rust rewrite of https://github.com/HernandoR/not3code _(TypeScript, updated: 2026-12-16)_
+- [HernandoR/Ferrum](https://github.com/HernandoR/Ferrum) — Headless Rust orchestration server for T3 Code _(Rust, updated: 2026-12-16)_
 - [HernandoR/miniflux-v2](https://github.com/HernandoR/miniflux-v2) — Minimalist and opinionated feed reader _(Go, updated: 2026-12-14)_
 - [HernandoR/FrameCloud](https://github.com/HernandoR/FrameCloud) — A point cloud lib that uses table engine like polars and pandas as backend _(Python, updated: 2026-12-14)_
 - [HernandoR/agent-skillset](https://github.com/HernandoR/agent-skillset) — No description. _(Python, updated: 2026-12-10)_
